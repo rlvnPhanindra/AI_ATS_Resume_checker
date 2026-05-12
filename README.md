@@ -1,20 +1,70 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# AI ATS Resume Checker
 
-# Run and deploy your AI Studio app
+AI ATS Resume Checker is a resume analysis app that compares a candidate resume against a job description and returns a structured ATS-style evaluation. It extracts text from PDF, DOCX, and TXT files, sends the content to Gemini for analysis, and presents the results in a clean dashboard.
 
-This contains everything you need to run your app locally.
+## What it does
 
-View your app in AI Studio: https://ai.studio/apps/a3c5aaa2-516c-452c-9a37-456f22c998d5
+- Compares a resume against a job description
+- Generates a match score and executive summary
+- Highlights missing critical and preferred keywords
+- Reviews ATS-friendly formatting issues
+- Suggests improved bullet points using the XYZ formula
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React 19
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Google Gemini API
+- pdfjs-dist
+- Mammoth
 
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- A Gemini API key
+
+### Installation
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+   ```bash
+   npm install
+   ```
+
+2. Create a `.env.local` file in the project root and add your Gemini API key:
+
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open the app in your browser at the local Vite URL shown in the terminal.
+
+## Usage
+
+1. Paste the job description into the form.
+2. Upload a resume in PDF, DOCX, or TXT format.
+3. Run the analysis.
+4. Review the score, keyword gaps, formatting audit, and bullet-point suggestions.
+
+## Scripts
+
+- `npm run dev` - Start the development server
+- `npm run build` - Build the app for production
+- `npm run preview` - Preview the production build locally
+- `npm run lint` - Type-check the project
+
+## Notes
+
+- Scanned PDFs may not extract clean text if they contain only images.
+- The analysis depends on the quality of the job description and resume text provided.

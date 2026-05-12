@@ -64,6 +64,27 @@ AI ATS Resume Checker is a resume analysis app that compares a candidate resume 
 - `npm run preview` - Preview the production build locally
 - `npm run lint` - Type-check the project
 
+## Deployment
+
+This project builds as a standard Vite static site. The production bundle is created in the `dist` folder, so it can be deployed to static hosting platforms such as Vercel, Netlify, or any service that serves static assets.
+
+### Production build
+
+```bash
+npm run build
+```
+
+### Recommended deployment settings
+
+- Build command: `npm run build`
+- Output directory: `dist`
+- Environment variable: `GEMINI_API_KEY`
+
+### Notes for deployment
+
+- Make sure the Gemini API key is configured in the hosting platform before deploying.
+- If you move the app to a different hosting setup, confirm that the environment variable is available where the app runs.
+
 ## Notes
 
 - Scanned PDFs may not extract clean text if they contain only images.
